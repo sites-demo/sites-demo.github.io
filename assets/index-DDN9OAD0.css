@@ -186,7 +186,7 @@
 .mv-range .mv-shot, .mv-local .mv-shot {
   box-shadow:0 12px 32px -14px #17171a38; border-radius:clamp(8px,1.15vw,20px);
 }
-.mv-range img { margin: -38.5% 0 -3.95%; }
+.mv-range img { margin: -38.5% 0 -4.9%; }
 .mv-mobile { display:grid; grid-template-columns: 1fr 1.55fr; align-items:center; gap:6%; }
 .mv-mobile p { margin-top:1.25em; }
 .mv-phones {
@@ -234,11 +234,14 @@
 @media (max-width: 600px) {
   .story.mv-case .story-head h1 { font-size: 16vw; }
   .mv-body .mv-lead.story-visual { aspect-ratio:1.43; }
-  .mv-laptop { width:77%; left:8.5%; top:14%; }
+  .mv-laptop { width:74%; left:9%; top:14%; }
   .mv-lead .mv-device { width:23.5%; right:5%; bottom:8%; }
   .mv-phones { padding-inline: 5%; gap: 5%; }
-  .mv-range,.mv-local { overflow-x:auto; }
+  .mv-range { overflow-x:auto; }
   .mv-range .mv-shot { width:240%; }
-  .mv-local .mv-shot { width:162%; }
+  .mv-local .mv-shot { aspect-ratio: 1.82; }
+  .mv-local img { max-width:none; width:151%; margin:-41.5% 0 0 -25.5%; }
+  .mv-local .mv-shot:has(img[width="1934"]) { aspect-ratio:1.68; }
+  .mv-local img[width="1934"] { width:100%; margin:0; }
   .mv-tabs { margin-top:22px; }
 }
